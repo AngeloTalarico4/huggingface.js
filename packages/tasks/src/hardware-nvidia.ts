@@ -1072,13 +1072,27 @@ export const NVIDIA_SKUS: Record<string, NvidiaHardwareSpec> = {
 		power: 250,
 		releaseYear: 2016,
 	},
-	P40: {
-		tflops: 11.76, // float32 (GPU does not support native float16)
-		memory: [24],
-		computeCapability: 6.1,
-		msrp: 5_700,
-		power: 250,
-		releaseYear: 2016,
+	"Quadro P2000": {
+  tflops: 3.0,
+  memory: [5],
+  msrp: 707,
+  power: 75,
+  releaseYear: 2017,
+},
+"Quadro P1000": {
+  tflops: 1.894,
+  memory: [4],
+  msrp: 375,
+  power: 47,
+  releaseYear: 2017,
+},
+P40: {
+	tflops: 11.76, // float32 (GPU does not support native float16)
+	memory: [24],
+	computeCapability: 6.1,
+	msrp: 5_700,
+	power: 250,
+	releaseYear: 2016,
 	},
 	P100: {
 		tflops: 19.05,
